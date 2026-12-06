@@ -1,6 +1,6 @@
 {
   "name": "@thetypefounders/continue-with-google",
-  "version": "2.0.1",
+  "version": "2.1.0",
   "license": "Apache-2.0",
   "author": "Ivan Ukhov <ivan.ukhov@gmail.com>",
   "description": "Browser authentication and API authorization with Google",
@@ -36,21 +36,21 @@
     "authenticator": "^1.1.5"
   },
   "devDependencies": {
-    "@trivago/prettier-plugin-sort-imports": "^6.0.2",
+    "@trivago/prettier-plugin-sort-imports": "^6.0.3",
     "@types/authenticator": "^1.1.4",
-    "@types/node": "^26.4.0",
-    "dotenv": "^17.4.2",
-    "google-auth-library": "^11.0.2",
-    "prettier": "^3.9.6",
-    "puppeteer": "^25.9.0",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10",
+    "google-auth-library": "^11.3.4",
+    "prettier": "^3.10.2",
+    "puppeteer": "^26.0.0",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2",
     "typescript": "^7.0.2",
-    "vitest": "^4.1.11"
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "google-auth-library": "10 || 11",
-    "puppeteer": "25"
+    "puppeteer": "25 || 26"
   },
   "scripts": {
     "build": "tsc",
