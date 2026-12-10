@@ -44,3 +44,12 @@ jobs:
           npm run test
         env:
           ENVIRONMENT: ${{ secrets.ENVIRONMENT }}
+
+  dependabot:
+    name: Dependabot
+    needs: [check, test]
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    uses: the-type-founders/actions/.github/workflows/dependabot.yml@97a0107df66814453077cef47e979867fc8f16e3 # v4.8.0
+    secrets:
+      client-id: ${{ secrets.DEPENDABOT_MERGE_CLIENT_ID }}
+      private-key: ${{ secrets.DEPENDABOT_MERGE_PRIVATE_KEY }}
