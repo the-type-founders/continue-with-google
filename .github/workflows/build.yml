@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 26.x
       - run: npm clean-install
@@ -35,7 +35,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 26.x
       - run: npm ci
@@ -49,7 +49,7 @@ jobs:
     name: Dependabot
     needs: [check, test]
     if: github.event.pull_request.user.login == 'dependabot[bot]'
-    uses: the-type-founders/actions/.github/workflows/dependabot.yml@97a0107df66814453077cef47e979867fc8f16e3 # v4.8.0
+    uses: the-type-founders/actions/.github/workflows/dependabot.yml@0f5781bb08540b9468d13d0c64196df9133984a2 # v4.10.0
     secrets:
       client-id: ${{ secrets.DEPENDABOT_MERGE_CLIENT_ID }}
       private-key: ${{ secrets.DEPENDABOT_MERGE_PRIVATE_KEY }}
